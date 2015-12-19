@@ -1,3 +1,7 @@
+## 1.2
+
+This release just contains some corrections to make the page look less aweful on small screens. Next release will sure contain some nice features and be the release to make the whole page public.
+
 ## 1.1
 
 The first patch release. Lots of small fixes and enhancements. The biggest changes are the switch to a multilingual interface and an improved default sorting.
