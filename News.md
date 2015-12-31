@@ -1,3 +1,8 @@
+## 1.3
+
+Merry Christmas and happy new year!
+Every item now has a box with most its attributes. I also made some bugfixes.
+
 ## 1.2
 
 This release just contains some corrections to make the page look less aweful on small screens. Next release will sure contain some nice features and be the release to make the whole page public.
